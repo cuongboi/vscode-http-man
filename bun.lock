@@ -3,7 +3,7 @@
   "configVersion": 1,
   "workspaces": {
     "": {
-      "name": "http-explorer",
+      "name": "vscode-http-man",
       "devDependencies": {
         "@faker-js/faker": "^9.9.0",
         "@grpc/grpc-js": "^1.14.7",

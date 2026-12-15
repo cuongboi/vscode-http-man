@@ -37,12 +37,12 @@ jobs:
           bun run test
 
       - name: Package
-        run: npx -y @vscode/vsce@latest package --no-dependencies -o http-explorer.vsix
+        run: npx -y @vscode/vsce@latest package --no-dependencies -o vscode-http-man.vsix
 
       - name: Publish
-        run: npx -y @vscode/vsce@latest publish --oidc --packagePath http-explorer.vsix
+        run: npx -y @vscode/vsce@latest publish --oidc --packagePath vscode-http-man.vsix
 
       - uses: actions/upload-artifact@v4
         with:
           name: vsix
-          path: http-explorer.vsix
+          path: vscode-http-man.vsix
